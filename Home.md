@@ -5,5 +5,5 @@ pymodd
 create and edit modd.io games with python
 </p>
 
-### Documentation
+### Pages
 * [Install Guide](https://github.com/jeff5343/pymodd/wiki/Install-Guide)
