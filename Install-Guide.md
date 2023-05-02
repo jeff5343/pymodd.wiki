@@ -5,7 +5,7 @@ A code editor. If you are a beginner Visual Studio Code is recommended for its e
 Pymodd works with Python 3.8 or higher.
 Download the latest version of Python at [www.python.org/downloads/](https://www.python.org/downloads/).
 
-In a terminal, run `python3 --version` or `py -3 --version` for windows and verify that Python is installed.
+Run `python3 --version`, or `py -3 --version` for windows, in a terminal and verify that Python is installed.
 
 ### Installing
 Run the following command to download pymodd directly from PyPI
