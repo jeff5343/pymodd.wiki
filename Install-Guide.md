@@ -16,7 +16,7 @@ py -3 -m pip install -U pymodd
 
 ***
 
-now run `pymodd generate-project` and you should get a similar error message:
+Run `pymodd generate-project` in your shell and you should get a similar error message
 ```sh
 usage: pymodd generate-project [-h] json_file_path
 pymodd generate-project: error: the following arguments are required: json_file_path
