@@ -1,6 +1,6 @@
 ## Prerequisites
 Pymodd works with Python 3.8 or higher.
-Download the latest version of python at [https://www.python.org/downloads/](https://www.python.org/downloads/).
+Download the latest version of Python at [https://www.python.org/downloads/](https://www.python.org/downloads/).
 
 Run `python3 -V` in your shell and verify that Python is successfully installed.
 
