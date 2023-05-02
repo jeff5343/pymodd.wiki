@@ -1,2 +1,3 @@
-## ![pymodd-logo](https://user-images.githubusercontent.com/90739298/235581161-84541941-dcfb-48c5-9e26-38e4dc8b35b8.png) Documentation
+## ![dummy](https://user-images.githubusercontent.com/90739298/235581365-2aafeacb-13a3-4480-830a-4d6ab3418204.png) Documentation
+
 
