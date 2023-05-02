@@ -23,4 +23,4 @@ pymodd generate-project: error: the following arguments are required: json_file_
 ```
 
 ### Recommendations
-An IDE is recommended. If you are a beginner, vscode is an easy to use code editor. Download is at [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+An IDE is recommended. If you are a beginner, vscode is an easy to use code editor. A guide for using vscode with python is located at [https://code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension)
