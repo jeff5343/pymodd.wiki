@@ -8,7 +8,7 @@ Download the latest version of Python at [www.python.org/downloads/](https://www
 Run `python3 -V` in your shell and verify that Python is successfully installed.
 
 ### Installing
-Download pymodd directly from pypi
+Run the following command to download pymodd directly from PyPI
 ```sh
 python3 -m pip install -U pymodd
 ```
