@@ -21,3 +21,6 @@ Run `pymodd generate-project` in your shell and you should get a similar error m
 usage: pymodd generate-project [-h] json_file_path
 pymodd generate-project: error: the following arguments are required: json_file_path
 ```
+
+### Recommendations
+An IDE is recommended. If you are a beginner, vscode is an easy to use code editor. Download is at [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
