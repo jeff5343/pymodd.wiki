@@ -25,4 +25,5 @@ pymodd compile
 ```
 
 > if you are using VSCode, left click the pymodd project folder in the project structure sidebar and select the `Open in Integrated Terminal` option. Once inside the newly opened terminal, run `pymodd compile`
+
 insert picture here?
