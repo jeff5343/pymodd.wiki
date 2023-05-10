@@ -2,8 +2,9 @@
 A code editor. If you are a beginner Visual Studio Code is recommended for its ease of use and functionality. A guide for installing and setting up Visual Studio Code for Python is located at [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension).
 
 ### Prerequisites
-Pymodd works with Python 3.8 or higher.
-Download the latest version of Python at [www.python.org/downloads/](https://www.python.org/downloads/).
+> if you are using VSCode, a guide for setting VSCode up with Python is located at [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension)
+
+Pymodd works with Python 3.8 or higher. Download the latest version of Python at [www.python.org/downloads/](https://www.python.org/downloads/).
 
 Run `python3 --version`, or `py -3 --version` for windows, in a terminal and verify that Python is installed.
 
