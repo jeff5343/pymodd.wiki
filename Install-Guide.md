@@ -1,15 +1,15 @@
-### Recommendations
-A code editor. If you are a beginner Visual Studio Code is recommended for its ease of use and functionality. A guide for installing and setting up Visual Studio Code for Python is located at [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension).
+## Recommendations
+A code editor. If you are a beginner Visual Studio Code is a strongly recommended choice for its ease of use and functionality. The Visual Studio Code install page is located at [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 
-### Prerequisites
-> if you are using VSCode, a guide for setting VSCode up with Python is located at [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension)
+## Prerequisites
+> If you are using Visual Studio Code, follow this guide to set up Visual Studio Code with Python: [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension)
 
-Pymodd works with Python 3.8 or higher. Download the latest version of Python at [www.python.org/downloads/](https://www.python.org/downloads/).
+Pymodd works with Python 3.8 or higher. Download the latest version of Python at [www.python.org/downloads/](https://www.python.org/downloads/)
 
-Run `python3 --version`, or `py -3 --version` for windows, in a terminal and verify that Python is installed.
+Run `python3 --version`, or `py -3 --version` for windows, in a terminal to verify that Python is installed.
 
-### Installing
-Run the following command to download pymodd directly from PyPI
+## Installing
+Next, run the following command to download pymodd directly from PyPI
 ```sh
 python3 -m pip install -U pymodd
 ```
@@ -20,7 +20,7 @@ py -3 -m pip install -U pymodd
 
 ***
 
-Run `pymodd generate-project` in your shell and pymodd should output a similar error message
+Run `pymodd generate-project` in your terminal and pymodd should output a similar error message
 ```sh
 usage: pymodd generate-project [-h] json_file_path
 pymodd generate-project: error: the following arguments are required: json_file_path
