@@ -1,29 +1,32 @@
-### Generating a Pymodd Project
+In order to store your pymodd projects, it is recommended to create a new folder in your Documents directory or any other location of your choice. After creating the folder, open it in a code editor.
 
-> If you want to start from scratch, run the following command to generate a game from the “New Game” template and skip down to [Compiling a Pymodd Project](https://github.com/jeff5343/pymodd/wiki/Brief-Tutorial#compiling-a-pymodd-project)
+
+## Generating a Pymodd Project
+> Want to get started right away? Run this command in your editor's terminal to generate a game from a default template and then head down to [Compiling a Pymodd Project](https://github.com/jeff5343/pymodd/wiki/Brief-Tutorial#compiling-a-pymodd-project)
 > ```sh
 > pymodd generate-project default-template
 > ```
 
-To generate a pymodd project you first need to download your modd.io game’s json file.
+To generate a pymodd project from a modd.io game, first export the game's json file.  ( `Editor` -> `Export JSON` )
 
-![Screen Shot 2023-05-02 at 8 29 03 PM](https://user-images.githubusercontent.com/90739298/235828896-16839825-e9a4-4d86-a764-e1f33c9ba7fc.png)
+![export JSON](https://github.com/jeff5343/pymodd/assets/90739298/bb8f14e4-60c9-4dc8-83a2-4393b4762bc5)
 
-After you have downloaded the json file, feed in the path of the json file to the `pymodd generate-project` command: 
+After you have downloaded the json file, feed in the path of the json file to the project generator command: 
 ```sh
 pymodd generate-project PATH_TO_JSON_FILE
 ```
 
-Here is a guide on how to get the path of a file: put link here later!
+> 💡 VSCode tip: toggle the terminal panel using the `` Ctrl + ` `` shortcut.
 
-
-### Compiling a Pymodd Project
-To compile a pymodd project, travel inside the pymodd project then run the `pymodd compile` command:
+## Compiling a Pymodd Project
+To compile a pymodd project, travel inside your pymodd project's directory then run the `pymodd compile` command:
 ```sh
-cd ~/Documents/PymoddProjects/tower_defense
+cd project_folder_name
 pymodd compile
 ```
 
-> if you are using VSCode, left click the pymodd project folder in the project structure sidebar and select the `Open in Integrated Terminal` option. Once inside the newly opened terminal, run `pymodd compile`
+> 💡 VSCode tip: if you prefer, you can left click the pymodd project folder in the project structure sidebar, select the `Open in Integrated Terminal` option, and then run the compile command
 
-insert picture here?
+Head back to your game and import the compiled json file. ( `Editor` -> `Import JSON` )
+
+![import JSON](https://github.com/jeff5343/pymodd/assets/90739298/5e014436-679c-45ca-9a2b-0f7b2dae4fcc)
