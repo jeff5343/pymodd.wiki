@@ -7,7 +7,7 @@ create and edit modd.io games in python
 
 
 ### What is pymodd?
-Pymodd is a tool for developing modd.io games in Python. It has two main functionalities, generating and compiling a pymodd project. A pymodd project can be either generated from a default template or a modd.io game. Inside a pymodd project, game properties including scripts, entity scripts, and game variables can be edited in python. Afterwards, a pymodd project can be compiled to generate a new json file to import directly into a modd.io game.
+Pymodd is a tool for developing modd.io games in Python. It offers two main functions: generating and compiling a pymodd project. A pymodd project can be generated from a default template or a modd.io game. Inside a pymodd project, scripts, entity scripts, and game variables can be edited in Python. Finally, a pymodd project can be compiled to generate a new JSON file that can be directly imported into a modd.io game.
 
 ### Pages
 [Install Guide](https://github.com/jeff5343/pymodd/wiki/Install-Guide)
