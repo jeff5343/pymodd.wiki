@@ -13,4 +13,4 @@ Pymodd is a tool for developing modd.io games in Python. It offers two main func
 
 [Install Guide](https://github.com/jeff5343/pymodd/wiki/Install-Guide)
 
-[Brief Tutorial](https://github.com/jeff5343/pymodd/wiki/Brief-Tutorial)
+[Generating and Compiling a Pymodd Project](https://github.com/jeff5343/pymodd/wiki/Generating-and-Compiling-a-Pymodd-Project)
