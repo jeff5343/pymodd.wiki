@@ -2,7 +2,7 @@ In order to store your pymodd projects, it is recommended to create a new folder
 
 
 ## Generating a Pymodd Project
-> Want to get started right away? Run this command in your editor's terminal to generate a game from a default template and then head down to [Compiling a Pymodd Project](https://github.com/jeff5343/pymodd/wiki/Brief-Tutorial#compiling-a-pymodd-project)
+> Want to get started right away? Run this command in your editor's terminal to generate a game from a default template and then head down to [Compiling a Pymodd Project](https://github.com/jeff5343/pymodd/wiki/Generating-and-Compiling-a-Pymodd-Project#compiling-a-pymodd-project)
 > ```sh
 > pymodd generate-project default-template
 > ```
