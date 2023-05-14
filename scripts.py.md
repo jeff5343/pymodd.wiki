@@ -3,6 +3,8 @@ Show default script template boilerplate
 ## Actions
 Inside the script method you can call actions. Each action must be called on a new line
 
+Show modd.io screenshot for photos!
+
 > To view all the actions currently implemented in pymodd go to (provide link)
 
 
