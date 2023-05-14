@@ -11,7 +11,7 @@ To generate a pymodd project from a modd.io game, first export the game's json f
 
 ![export JSON](https://github.com/jeff5343/pymodd/assets/90739298/bb8f14e4-60c9-4dc8-83a2-4393b4762bc5)
 
-After you have downloaded the json file, feed in the path of the json file to the project generator command: 
+After you have downloaded the json file, open your editor's terminal and then feed in the path of the json file to the project generator command: 
 ```sh
 pymodd generate-project PATH_TO_JSON_FILE
 ```
