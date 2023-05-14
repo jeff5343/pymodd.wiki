@@ -1,5 +1,5 @@
 ## Recommendations
-A code editor. If you are a beginner Visual Studio Code is a strongly recommended choice for its ease of use and functionality. The Visual Studio Code install page is located at [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
+A code editor. If you are a beginner Visual Studio Code is a strongly recommended choice for its ease of use. The Visual Studio Code install page is located at [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 
 ## Prerequisites
 > If you are using Visual Studio Code, follow this guide to set up Visual Studio Code with Python: [code.visualstudio.com/docs/python/python-tutorial](https://code.visualstudio.com/docs/python/python-tutorial#_install-visual-studio-code-and-the-python-extension)
