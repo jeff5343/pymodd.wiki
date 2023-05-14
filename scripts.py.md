@@ -8,7 +8,7 @@ Show modd.io screenshot for photos!
 > To view all the actions currently implemented in pymodd go to (provide link)
 
 
-## Action Arguments
+## Arguments
 
 Action arguments can be numbers, strings, booleans, or functions
 
