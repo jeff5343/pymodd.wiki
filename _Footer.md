@@ -1,1 +1,1 @@
-:construction: docs under construction
+:construction: docs are under construction
