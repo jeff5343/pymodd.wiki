@@ -27,6 +27,6 @@ pymodd compile
 
 > 💡 VSCode tip: if you are having issues, left click the pymodd project folder in the project structure sidebar, select the `Open in Integrated Terminal` option, and then run the `pymodd compile` command
 
-Head back to your game and import the compiled json file. ( `Editor` -> `Import JSON` )
+Head back to your game and import the compiled json file located in the `output` folder of your pymodd project. ( `Editor` -> `Import JSON` )
 
 ![import JSON](https://github.com/jeff5343/pymodd/assets/90739298/5e014436-679c-45ca-9a2b-0f7b2dae4fcc)
