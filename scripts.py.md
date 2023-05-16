@@ -12,7 +12,7 @@ def every_second():
 The [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator accepts two arguments:
 * `triggers` - a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L283) enums. if not provided it defaults to an empty list
 
-* `name` - a string, if not provided it defaults to the name of the script's function with underscores removed (`every_second` -> `every second`)
+* `name` - a string. if not provided it defaults to the name of the script's function with underscores removed (`every_second` -> `every second`)
 
 ## Actions
 > the actions currently implemented in pymodd are located at [pymodd/actions.py](https://github.com/jeff5343/pymodd/blob/main/pymodd/actions.py)
@@ -40,7 +40,7 @@ play_ad_for_player(OwnerOfEntity(LastTriggeringUnit()))
 
 If statement actions are represented as python if statements:
 
-* with both `then` and `else` actions
+* with `then` and `else` actions
 
   ```py
   if (NumberOfPlayers() < 5 and NumbersOfItems() < 10) or NumberOfUnitsOfUnitType(UnitTypes.FROG) <= 2:
@@ -49,7 +49,7 @@ If statement actions are represented as python if statements:
       send_chat_message_to_everyone('wow, lots of entities in the game')
   ```
 
-* with only `then` actions
+* with `then` actions
 
   ```py
   if NumberOfPlayers() < 5 and NumbersOfItems() < 10:
@@ -90,7 +90,7 @@ The following actions are represented as python for loops:
 
 * for type in a group:
 
-  * `for type in GROUP_FUNCTION`
+  * `for TYPE in GROUP_FUNCTION`
 
     > the `unit` variable is represented as a `SelectedUnit()` during compilation
 
@@ -99,7 +99,7 @@ The following actions are represented as python for loops:
         destroy_entity(unit)
     ```
 
-  * `for type in GROUP_VARIABLE`
+  * `for TYPE in GROUP_VARIABLE`
 
     > the `item_type` variable is represented as a `SelectedItemType()` during compilation
 
@@ -111,7 +111,20 @@ The following actions are represented as python for loops:
 ## Operations
 
 ### Calculations
-> uses `+`, `-`, `*`, `/` for operations and `**` for exponents
+> use the `+`, `-`, `*`, `/`, `%` operators for basic arithmetic and the `**` operator for exponents
+
+<img width="600" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/1845b04c-c6e0-4b4e-90d0-9eb2214abead">
+
+```py
+(5 * (NumberOfPlayers() - 2)) + (5 ** 2)
+```
 
 ### Concatenations
-> uses `+` to concatenate objects
+> use the `+` operator to concatenate objects
+
+<img width="600" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/29cac92b-10b5-4364-a0e9-84b0e6560c50">
+
+```py
+NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTriggeringPlayer())
+```
+
