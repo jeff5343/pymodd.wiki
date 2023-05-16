@@ -1,7 +1,7 @@
 The `scripts.py` file contains definitions of global scripts.
 
 ## Scripts
-Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator and are `snake_cased`.
+Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator and are `snake_cased`
 
 ```py
 @script(triggers=[Trigger.EVERY_SECOND])
@@ -74,46 +74,44 @@ while NumberOfPlayers < 2:
 ### For Loops
 The following actions are represented as python for loops:
 
-* `repeat` -> `for _ in repeat(times)`
+* repeat: `for _ in repeat(TIMES)`
 
   ```py
   for _ in repeat(5):
       send_chat_message('hi!')
   ```
 
-* `for loop` -> `for variable in range(start, end)`
+* for loop: `for VARIABLE in range(START, END)`
 
   ```py
   for Variables.I in range(0, 5):
       send_chat_message('i: ' + Variables.I)
   ```
 
-* `for type in group function`
-  > the `unit` variable is represented as a `SelectedUnit()` during compilation
+* for type in a group:
 
-  ```py
-  for unit in AllUnitsInTheGame():
-      destroy_entity(unit)
-  ```
+  * `for type in GROUP_FUNCTION`
 
-* `for type in group variable`
-  > the `item_type` variable is represented as a `SelectedItemType()` during compilation
+    > the `unit` variable is represented as a `SelectedUnit()` during compilation
 
-  ```py
-  for item_type in ItemTypes.SPECIAL_ITEM_TYPES:
-      i'll find some action to put here
-  ```
+    ```py
+    for unit in AllUnitsInTheGame():
+        destroy_entity(unit)
+    ```
+
+  * `for type in GROUP_VARIABLE`
+
+    > the `item_type` variable is represented as a `SelectedItemType()` during compilation
+
+    ```py
+    for item_type in ItemTypes.SPECIAL_ITEM_TYPES:
+        give_new_item_to_unit(item_type, LastTriggeringUnit())
+    ```
 
 ## Operations
 
 ### Calculations
-* `+`, `-`, `*`, `/`
-* `**` for exponents
-> ex:
+> uses `+`, `-`, `*`, `/` for operations and `**` for exponents
 
 ### Concatenations
-* `+` between strings
-> ex:
-
-
-
+> uses `+` to concatenate objects
