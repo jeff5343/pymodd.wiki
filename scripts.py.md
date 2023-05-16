@@ -1,4 +1,4 @@
-The `scripts.py` file contains definitions of global scripts.
+Global scripts are edited and created in the `scripts.py` file. Here is an overview of the components of scripting in pymodd:
 
 ## Scripts
 Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator and are `snake_cased`
