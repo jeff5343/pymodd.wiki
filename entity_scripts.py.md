@@ -1,6 +1,8 @@
 Scripts and keybindings of entity types are edited in the `entity_scripts.py` file.
 
 ## Entity Scripts Class
+> after, defining your class, don't forget to add it to the `entity_scripts` list in `mappings.py` (GIVE LINK HERE LATER!)
+
 To start editing an entity type's properties, subclass the [`EntityScripts`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L8) class and override its `_build` method. Inside the `_build` method three fields can be filled in: `entity_type`, `keybindings`, `scripts`
 
 ```py
