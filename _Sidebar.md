@@ -7,4 +7,4 @@
   * [`scripts.py`](https://github.com/jeff5343/pymodd/wiki/scripts.py)
   * [`entity_scripts.py`](https://github.com/jeff5343/pymodd/wiki/entity_scripts.py)
   * [`mapping.py`](https://github.com/jeff5343/pymodd/wiki/mapping.py)
-  * `game_variables.py`
+  * [`game_variables.py`](https://github.com/jeff5343/pymodd/wiki/game_variables.py)
