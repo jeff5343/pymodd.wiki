@@ -1,0 +1,1 @@
+Create and edit the order of global scripts in `mapping.py`
