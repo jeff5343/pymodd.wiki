@@ -1,1 +1,1 @@
-Create and edit scripts and keybindings of entitys in the `entity_scripts.py` file. 
+Scripts and keybindings of entities are edited in the `entity_scripts.py` file. 
