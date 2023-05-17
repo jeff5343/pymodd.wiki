@@ -116,7 +116,7 @@ Set timeout actions are represented as python with statements:
 
 ```py
 with after_timeout(1000):
-    stop_music_for_everyone()
+    send_chat_message_to_everyone('timeout is over')
 ```
 
 ## Operations
