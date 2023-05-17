@@ -1,7 +1,7 @@
 Global scripts are edited and created in the `scripts.py` file. Here is an overview of the components of scripting in pymodd:
 
 ## Scripts
-Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator and are `snake_cased`
+Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator and are `snake_cased`
 
 ```py
 @script(triggers=[Trigger.EVERY_SECOND])
@@ -9,8 +9,8 @@ def every_second():
     ...
 ```
 
-The [`script`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L59) decorator accepts two arguments:
-* `triggers` - a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/script-class-to-function/pymodd/script.py#L283) enums. if not provided it defaults to an empty list
+The [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator accepts two arguments:
+* `triggers` - a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. if not provided it defaults to an empty list
 
 * `name` - a string. if not provided it defaults to the name of the script's function with underscores removed (`every_second` -> `every second`)
 
