@@ -12,7 +12,7 @@ def every_second():
 The [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator accepts two arguments:
 * `triggers`: a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. if not provided it defaults to an empty list
 
-* `name`: a string. if not provided it defaults to the name of the script's function with underscores removed 
+* `name`: a string. if not provided it defaults to the function's name with underscores removed 
   > `every_second` -> `every second`
 
 ## Actions
