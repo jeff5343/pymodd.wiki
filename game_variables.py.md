@@ -1,0 +1,1 @@
+Create and edit properties of environment variables in `game_variables.py`.
