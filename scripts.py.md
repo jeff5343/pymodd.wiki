@@ -92,8 +92,7 @@ The following actions are represented as python for loops:
 
   * `for TYPE in GROUP_FUNCTION`
 
-    > the `unit` variable is represented as a `SelectedUnit()` during compilation
-
+    > the value of the `TYPE` variable is determined during compilation. In this case the `unit` variable will be represented as a `SelectedUnit()`
     ```py
     for unit in AllUnitsInTheGame():
         destroy_entity(unit)
@@ -101,19 +100,27 @@ The following actions are represented as python for loops:
 
   * `for TYPE in GROUP_VARIABLE`
 
-    > the `item_type` variable is represented as a `SelectedItemType()` during compilation
+    > the value of the `TYPE` variable is determined during compilation. In this case the `item_type` variable will be represented as a `SelectedItemType()`
 
     ```py
     for item_type in ItemTypes.SPECIAL_ITEM_TYPES:
         give_new_item_to_unit(item_type, LastTriggeringUnit())
     ```
 
+### With Statements
+Set timeout actions are represented as python with statements:
+
+```py
+with after_timeout(1000):
+    stop_music_for_everyone()
+```
+
 ## Operations
 
 ### Calculations
 > use the `+`, `-`, `*`, `/`, `%` operators for basic arithmetic and the `**` operator for exponents
 
-<img width="600" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/1845b04c-c6e0-4b4e-90d0-9eb2214abead">
+<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/bff44188-73b7-4744-b1f2-cc0748685df3">
 
 ```py
 (5 * (NumberOfPlayers() - 2)) + (5 ** 2)
@@ -121,8 +128,7 @@ The following actions are represented as python for loops:
 
 ### Concatenations
 > use the `+` operator to concatenate objects
-
-<img width="600" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/29cac92b-10b5-4364-a0e9-84b0e6560c50">
+<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/382ac601-7002-4694-8ee6-baaf3e27ce2d">
 
 ```py
 NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTriggeringPlayer())
