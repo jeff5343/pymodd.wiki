@@ -1,7 +1,7 @@
 Global scripts are edited and created in the `scripts.py` file. Here is an overview of the components of scripting in pymodd:
 
 ## Scripts
-Scripts are defined as functions with the [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator and are `snake_cased`
+Scripts are defined as `snake_cased` functions with the [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator
 
 ```py
 @script(triggers=[Trigger.EVERY_SECOND])
@@ -10,9 +10,9 @@ def every_second():
 ```
 
 The [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator accepts two arguments:
-* `triggers`: a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. if not provided it defaults to an empty list
+* `triggers`: a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. If not provided it defaults to an empty list
 
-* `name`: a string. if not provided it defaults to the function's name with underscores removed 
+* `name`: a string. If not provided it defaults to the function's name with underscores removed 
   > `every_second` -> `every second`
 
 ## Actions
@@ -21,7 +21,10 @@ The [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60
 Actions in pymodd are defined as functions and are `snake_cased`. Actions should be called in the body of a script's function and separated by a new line.
 
 ```py
-stop_music_for_everyone()
+@script(triggers=[Trigger.EVERY_SECOND])
+def every_second():
+    send_chat_message('shutting down')
+    stop_music_for_everyone()
 ```
 
 ## Functions
@@ -34,7 +37,7 @@ play_ad_for_player(OwnerOfEntity(LastTriggeringUnit()))
 ```
 
 ## Statements
-> ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the commented out statement **will not** be included in the JSON file. A backup of your original game’s json file will always be available in your project’s `utils` folder.
+> ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the statement **will not** be included in the JSON file. A backup of your original game’s json file will always be available in your project’s `utils` folder.
 
 ### If Statements
 > the `and`, `or`, `==`, `!=`, `>`, `<`, `>=`, `<=` operators are used for equality
