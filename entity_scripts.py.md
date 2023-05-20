@@ -3,7 +3,7 @@ Scripts and keybindings of entity types are edited in the `entity_scripts.py` fi
 ## Entity Scripts Class
 > after defining your class, don't forget to append it to the `entity_scripts` field in your [`Game`](https://github.com/jeff5343/pymodd/wiki/mapping.py#game) class
 
-To start editing the properties of an entity type, subclass the [`EntityScripts`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L8) class and override its `_build` method. Inside the `_build` method three fields can be modified: `entity_type`, `keybindings`, `scripts`
+To start editing the properties of an entity type, subclass the [`EntityScripts`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L8) class and override its `_build` method. Inside the `_build` method three fields can be modified: `entity_type`, `keybindings`, and `scripts`
 
 ```py
 class Human(EntityScripts):
@@ -14,13 +14,13 @@ class Human(EntityScripts):
 ```
 
 ### Entity Type
-The `entity_type` field accepts a `UnitType`, `ItemType`, or a `ProjectileType`. This determines which entity type the settings of the class will correspond to.
+The `entity_type` field accepts a `UnitType`, `ItemType`, or a `ProjectileType`. This determines which entity type the settings of the class will correspond with.
 
 
 ### Keybindings
-The `keybindings` field only works for `UnitType` entity types. It accepts a dictionary of [`Key`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L56) enums to [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) objects.
+The `keybindings` field is only used for unit types. The field accepts a dictionary of [`Key`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L56) enums to [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) objects.
 
-> `key_down_script` and `key_up_script` arguments of [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) objects can be either global scripts or entity scripts
+> the [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) arguments `key_down_script` and `key_up_script` can be set as global scripts, entity scripts, or `None`
 
 ```py
 self.keybindings = {
@@ -30,7 +30,7 @@ self.keybindings = {
 ```
 
 ### Scripts
-The `scripts` field accepts a list of `script` function calls
+The `scripts` field accepts a list of scripts defined in the class
 ```py
 self.scripts = [
     self.use_item(),
@@ -38,7 +38,7 @@ self.scripts = [
 ]
 ```
 
-Scripts of entity types must be defined inside the `EntityScripts` subclass:
+Here is an example of the structure of a `EntityScripts` class:
 ```py
 class Pooper(EntityScripts):
     def _build(self):
