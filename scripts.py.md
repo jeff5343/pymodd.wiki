@@ -61,7 +61,7 @@ NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTrigge
 > ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the statement **will not** be included in the JSON file. A backup of your original game’s json file will always be available in your project’s `utils` folder.
 
 ### If Statements
-> the `and`, `or`, `==`, `!=`, `>`, `<`, `>=`, `<=` operators are used for equality
+> the `and`, `or`, `==`, `!=`, `>`, `<`, `>=`, `<=` operators are used for comparisons
 
 If statement actions are represented as python if statements:
 
@@ -103,14 +103,14 @@ The following actions are represented as python for loops:
 
   ```py
   for _ in repeat(5):
-      send_chat_message('hi!')
+      make_unit_drop_all_items(LastTriggeringUnit())
   ```
 
 * for loop: `for VARIABLE in range(START, END)`
 
   ```py
   for Variable.I in range(0, 5):
-      send_chat_message('i: ' + Variable.I)
+      create_item_at_position(ItemType.KNIFE, XyCoordinate(Variable.I * 25, 100))
   ```
 
 * for type in a group:
