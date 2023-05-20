@@ -1,3 +1,19 @@
 Create and edit properties of environment variables in `game_variables.py`.
 
-Each class represents a different variable type. Constants of each class corresponds to a variable object that can be used anywhere in your project. Some variable attributes can be modified. For variables with data types, the default value of the variable can be edited. Group data types can have lists with entity types as their default values but the default value of regions cannot be edited. The default values of `PlayerGroup`, `ItemGroup`, and `UnitGroup` does not accept default values as they do not have one. When writing ur own variables, u don’t need to include the id. it will automatically generate for u a template data for that variable and an id
+## Variable Category Classes
+Each class in game_variables.py represents a different category of variables. Currently the following variable categories are: list the classes
+
+### Class Variables
+The class variables of each category class corresponds to a variable base object that can be used anywhere in a project like so:
+
+code example
+
+Some variable attributes of variable base objects can be modified.
+
+For most variable categories, only the id and name can be modified as of now. If an id is not provided, an id for that specific variable will be generated during compilation
+
+For `VariableBase` objects their name, datatype, and default value can be modified. Most default types are single value strings, booleans, or numbers. Group type data types hold lists with entity types for their default values. 
+
+code example
+
+The `PlayerGroup`, `ItemGroup`, and `UnitGroup` datatypes do not accept default values as they do not require one. Regions also do not accept any default values.
