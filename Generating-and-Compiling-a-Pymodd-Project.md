@@ -18,6 +18,8 @@ pymodd generate-project PATH_TO_JSON_FILE
 
 > 💡 VSCode tip: toggle the terminal panel using the `` Ctrl + ` `` shortcut.
 
+> from here you can start to edit your project with the [`Pymodd Project Structure`] guide as a reference or try to compile your project.
+
 ## Compiling a Pymodd Project
 To compile a pymodd project, travel inside your pymodd project's directory then run the `pymodd compile` command:
 ```sh
