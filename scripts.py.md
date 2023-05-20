@@ -36,6 +36,27 @@ Functions in pymodd are defined as classes and are `PascalCased`. Functions can 
 play_ad_for_player(OwnerOfEntity(LastTriggeringUnit()))
 ```
 
+
+## Operations
+
+### Calculations
+> use the `+`, `-`, `*`, `/`, `%` operators for basic arithmetic and the `**` operator for exponents
+
+<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/bff44188-73b7-4744-b1f2-cc0748685df3">
+
+```py
+(5 * (NumberOfPlayers() - 2)) + (5 ** 2)
+```
+
+### Concatenations
+> use the `+` operator to concatenate objects
+<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/382ac601-7002-4694-8ee6-baaf3e27ce2d">
+
+```py
+NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTriggeringPlayer())
+```
+
+
 ## Statements
 > ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the statement **will not** be included in the JSON file. A backup of your original game’s json file will always be available in your project’s `utils` folder.
 
@@ -88,8 +109,8 @@ The following actions are represented as python for loops:
 * for loop: `for VARIABLE in range(START, END)`
 
   ```py
-  for Variables.I in range(0, 5):
-      send_chat_message('i: ' + Variables.I)
+  for Variable.I in range(0, 5):
+      send_chat_message('i: ' + Variable.I)
   ```
 
 * for type in a group:
@@ -118,23 +139,3 @@ Set timeout actions are represented as python with statements:
 with after_timeout(1000):
     send_chat_message_to_everyone('timeout is over')
 ```
-
-## Operations
-
-### Calculations
-> use the `+`, `-`, `*`, `/`, `%` operators for basic arithmetic and the `**` operator for exponents
-
-<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/bff44188-73b7-4744-b1f2-cc0748685df3">
-
-```py
-(5 * (NumberOfPlayers() - 2)) + (5 ** 2)
-```
-
-### Concatenations
-> use the `+` operator to concatenate objects
-<img height="45" alt="concat" src="https://github.com/jeff5343/pymodd/assets/90739298/382ac601-7002-4694-8ee6-baaf3e27ce2d">
-
-```py
-NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTriggeringPlayer())
-```
-
