@@ -1,6 +1,6 @@
 Create and edit the order of global scripts in `mapping.py`
 
-## Games
+## Game
 Define games by subclassing the `Game` class.
 
 ### Entity Scripts
