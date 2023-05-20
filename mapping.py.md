@@ -9,5 +9,9 @@ quick example
 ### Entity Scripts
 Declare entity scripts that are part of your game by appending them to this field
 
+code example
+
 ### Scripts
 Declare global scripts that are part of your game by inserting them to this field. To create folders, use the `Folder` class and add scripts to that folder with a list.
+
+code example
