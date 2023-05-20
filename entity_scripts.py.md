@@ -1,9 +1,7 @@
 Scripts and keybindings of entity types are edited in the `entity_scripts.py` file.
 
 ## Entity Scripts Class
-> after defining your class, don't forget to append it to the `entity_scripts` field in your [`Game`](https://github.com/jeff5343/pymodd/wiki/mapping.py#game) class
-
-To start editing the properties of an entity type, subclass the [`EntityScripts`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L8) class and override its `_build` method. Inside the `_build` method three fields can be modified: `entity_type`, `keybindings`, and `scripts`
+To start editing the properties of an entity type, subclass the [`EntityScripts`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L8) class and override the `_build` method. Inside the `_build` method three fields can be modified: `entity_type`, `keybindings`, and `scripts`
 
 ```py
 class Human(EntityScripts):
@@ -13,8 +11,10 @@ class Human(EntityScripts):
         self.scripts = []
 ```
 
+> after defining your class, don't forget to append it to the `entity_scripts` field in your [`Game`](https://github.com/jeff5343/pymodd/wiki/mapping.py#game) class
+
 ### Entity Type
-The `entity_type` field accepts a `UnitType`, `ItemType`, or a `ProjectileType`. This determines which entity type the settings of the class will correspond with.
+The `entity_type` field accepts a `UnitType`, `ItemType`, or a `ProjectileType`. This determines what entity type the settings of the class will correspond with.
 
 
 ### Keybindings
@@ -30,7 +30,7 @@ self.keybindings = {
 ```
 
 ### Scripts
-The `scripts` field accepts a list of scripts defined in the class
+The `scripts` field accepts an ordered list of scripts defined in the class
 ```py
 self.scripts = [
     self.use_item(),
@@ -38,7 +38,7 @@ self.scripts = [
 ]
 ```
 
-Here is an example of the structure of a `EntityScripts` class:
+An example of the structure of a `EntityScripts` class:
 ```py
 class Pooper(EntityScripts):
     def _build(self):
