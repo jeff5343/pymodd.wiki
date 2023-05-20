@@ -8,7 +8,7 @@ To start editing an entity type's properties, subclass the [`EntityScripts`](htt
 ```py
 class Human(EntityScripts):
     def _build(self):
-        self.entity_type = UnitTypes.HUMAN
+        self.entity_type = UnitType.HUMAN
         self.keybindings = {}
         self.scripts = []
 ```
