@@ -1,7 +1,7 @@
 Create and edit the order of global scripts in `mapping.py`
 
 ## Game Class
-Define games by subclassing the `Game` class.
+Define games by subclassing the `Game` class and overriding the `_build` method. Once inside the method, two fields can be modified: `entity_scripts` and `scripts`
 ```py
 quick example
 ```
