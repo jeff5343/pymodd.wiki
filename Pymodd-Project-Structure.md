@@ -1,4 +1,4 @@
-Learn more about the components of each file in a pymodd project from the pages below
+Learn more about the components of each file in a pymodd project
 
 * [`scripts.py`](https://github.com/jeff5343/pymodd/wiki/scripts.py): create and edit global scripts
 * [`entity_scripts.py`](https://github.com/jeff5343/pymodd/wiki/entity_scripts.py): create and edit entity scripts and keybindings
