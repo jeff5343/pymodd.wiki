@@ -1,7 +1,7 @@
-Global scripts are edited and created in the `scripts.py` file. Here is an overview of the components of scripting in pymodd:
+Global scripts are edited and created in the `scripts.py` file.
 
 ## Scripts
-Scripts are defined as `snake_cased` functions with the [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator
+To create a new script, define a function with the [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator. 
 
 ```py
 @script(triggers=[Trigger.EVERY_SECOND])
@@ -10,15 +10,17 @@ def every_second():
 ```
 
 The [`script`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L60) decorator accepts two arguments:
-* `triggers`: a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. If not provided it defaults to an empty list
 
-* `name`: a string. If not provided it defaults to the function's name with underscores removed 
-  > `every_second` -> `every second`
+* the `triggers` field accepts a list of [`Trigger`](https://github.com/jeff5343/pymodd/blob/main/pymodd/script.py#L294) enums. If it is not provided it defaults to an empty list.
+
+* the `name` field accepts a string. If it is not provided it defaults to the function's name with underscores removed.
+  > ex: `every_second` -> `every second`
 
 ## Actions
 > the actions currently implemented in pymodd are located at [pymodd/actions.py](https://github.com/jeff5343/pymodd/blob/main/pymodd/actions.py)
 
-Actions in pymodd are defined as functions and are `snake_cased`. Actions should be called in the body of a script's function and separated by a new line.
+In the body of a script, actions can be called and should each be separated by a new line.
+Actions are defined as `snake_cased` functions.
 
 ```py
 @script(triggers=[Trigger.EVERY_SECOND])
@@ -30,7 +32,7 @@ def every_second():
 ## Functions
 > the functions currently implemented in pymodd are located at [pymodd/functions.py](https://github.com/jeff5343/pymodd/blob/main/pymodd/functions.py)
 
-Functions in pymodd are defined as classes and are `PascalCased`. Functions can be called in the arguments of actions and functions.
+Functions can be called in the arguments of actions and functions. Functions are defined as `PascalCased` classes.
 
 ```py
 play_ad_for_player(OwnerOfEntity(LastTriggeringUnit()))
@@ -58,12 +60,12 @@ NameOfPlayer(LastTriggeringPlayer()) + ': ' + LastCustomInputOfPlayer(LastTrigge
 
 
 ## Statements
-> ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the statement **will not** be included in the JSON file. A backup of your original game’s json file will always be available in your project’s `utils` folder.
+> ⚠️ if a statement was disabled in modd.io, the statement will be generated commented out in a pymodd project. During compilation, unless the statement is uncommented, the statement **will not** be included in the compiled JSON file. A backup of your original game’s JSON file will always be available in your project’s `utils` folder.
 
 ### If Statements
 > the `and`, `or`, `==`, `!=`, `>`, `<`, `>=`, `<=` operators are used for comparisons
 
-If statement actions are represented as python if statements:
+If statement actions are represented as if statements:
 
 * with `then` and `else` actions
 
@@ -74,14 +76,14 @@ If statement actions are represented as python if statements:
       send_chat_message_to_everyone('wow, lots of entities in the game')
   ```
 
-* with `then` actions
+* with only `then` actions
 
   ```py
   if NumberOfPlayers() < 5 and NumbersOfItems() < 10:
       send_chat_message_to_everyone('there are not many entities in the game')
   ```
 
-* with no actions
+* with no actions at all
 
   ```py
   if NumberOfPlayers() < 5:
@@ -89,7 +91,7 @@ If statement actions are represented as python if statements:
   ```
 
 ### While Loops
-While loop actions are represented as python while loops
+While loop actions are represented as while loops
 
 ```py
 while NumberOfPlayers < 2:
@@ -97,7 +99,7 @@ while NumberOfPlayers < 2:
 ```
 
 ### For Loops
-The following actions are represented as python for loops:
+The following actions are represented as for loops:
 
 * repeat: `for _ in repeat(TIMES)`
 
@@ -133,7 +135,7 @@ The following actions are represented as python for loops:
     ```
 
 ### With Statements
-Set timeout actions are represented as python with statements:
+Set timeout actions are represented as with statements:
 
 ```py
 with after_timeout(1000):
