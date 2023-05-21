@@ -1,1 +1,1 @@
-any questions or comments? visit my [discord server](https://discord.gg/rKUa3nqENH)
+any questions or comments? ask in the [discord server](https://discord.gg/rKUa3nqENH)
