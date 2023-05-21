@@ -1,1 +1,1 @@
-:construction: docs are under construction
+any questions or comments? visit my [discord server](https://discord.gg/rKUa3nqENH)
