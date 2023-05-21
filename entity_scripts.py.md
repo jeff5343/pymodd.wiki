@@ -34,18 +34,25 @@ self.keybindings = {
 ```
 
 ### Scripts
-The `scripts` field accepts an ordered list of scripts defined in the class
+The scripts field defines the structure of your entity scripts directory. It accepts an ordered list of entity scripts defined in your class and `Folder` objects. The `Folder` objects accepts a name and a list of more entity scripts and folders.
 ```py
 self.scripts = [
-    self.use_item(),
-    self.stop_using_item(),
+    self.respawn(),
+    Folder('abilities', [
+        self.use_item(),
+        self.stop_using_item(),
+    ]),
 ]
 ```
 
-An example of a structure of an `EntityScripts` class:
+An example of the structure of an `EntityScripts` class:
 ```py
 class Pooper(EntityScripts):
     def _build(self):
+        ...
+
+    @script(triggers=[])
+    def respawn():
         ...
 
     @script(triggers=[])
