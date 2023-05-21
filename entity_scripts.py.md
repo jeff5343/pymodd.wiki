@@ -14,11 +14,15 @@ class Human(EntityScripts):
 > after defining your class, don't forget to append it to the `entity_scripts` field in your [`Game`](https://github.com/jeff5343/pymodd/wiki/mapping.py#game) class
 
 ### Entity Type
-The `entity_type` field accepts a `UnitType`, `ItemType`, or a `ProjectileType`. This determines what entity type the settings of the class will correspond with.
+The `entity_type` field determines what entity type the settings of the class will modify. The field accepts a `UnitType`, `ItemType`, or a `ProjectileType`.
+
+```py
+self.entity_type = ItemType.SWORD
+```
 
 
 ### Keybindings
-The `keybindings` field is only used for unit types. The field accepts a dictionary of [`Key`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L56) enums to [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) objects.
+The `keybindings` field is only required for unit types. The field accepts a dictionary of [`Key`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L56) enums to [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) objects.
 
 > the [`KeyBehavior`](https://github.com/jeff5343/pymodd/blob/main/pymodd/entity_script.py#L19) arguments `key_down_script` and `key_up_script` can be set as global scripts, entity scripts, or `None`
 
@@ -38,7 +42,7 @@ self.scripts = [
 ]
 ```
 
-An example of the structure of a `EntityScripts` class:
+An example of a structure of an `EntityScripts` class:
 ```py
 class Pooper(EntityScripts):
     def _build(self):
