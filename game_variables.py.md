@@ -3,60 +3,56 @@ Create and edit properties of environment variables in `game_variables.py`.
 ## Variable Category Classes
 Each class in `game_variables.py` represents a different category of variables.
 
-Currently, the variable category classes generated include: `UnitType`, `PlayerType`, `ItemType`, `ProjectileType`, `Region`, `Variable`, `EntityVariable`, `PlayerVariable`, `AnimationType`, `AttributeType`, `ItemTypeGroup`, `UnitTypeGroup`, `State`, `Shop`, `Dialogue`, `Music`, `Sound`
+Currently, the names of all the variable category classes are `ItemType`, `ProjectileType`, `UnitType`, `PlayerType`, `ItemTypeGroup`, `UnitTypeGroup`, `Variable`, `EntityVariable`, `PlayerVariable`, `Region`, `Shop`, `Dialogue`, `Music`, `Sound`, `State`, `AnimationType`, and `AttributeType`.
 
-
-## Class Variables
-The class variables of each category class are defined as variable objects.
+### Category Class Variables
+The class variables of each variable category are defined as variable objects. The type of variable objects are determined by the class name of their variable category followed by the word `Base`.
 
 ```py
 class ItemType:
-    STICK = ItemTypeBase('BBCDO38dr7', name='Stick')
     KNIFE = ItemTypeBase('bMDJQyFACm', name='Knife')
     GRENADE = ItemTypeBase('tmAlzggQX4', name='Grenade')
 ```
 
-category class to variable class
-> put dropdown here with all the stuff? make the above thing a dropdown
+The `ItemTypeGroup`, `UnitTypeGroup`, and `Region` variable categories are exceptions and accept `VariableBase` objects.
 
-`UnitType` -> `UnitTypeBase`
-`PlayerType` -> `PlayerTypeBase`
-`ItemType`
-`ProjectileType`
-`Region`
-`Variable`
-`EntityVariable`
-`PlayerVariable`
-`AnimationType`
-`AttributeType`
-`ItemTypeGroup`
-`UnitTypeGroup`
-`State`
-`Shop`
-`Dialogue`
-`Music`
-`Sound`
+```py
+class Region:
+    SPAWN = VariableBase(name='spawn', data_type=DataType.REGION)
+```
 
+Removing a class variable will remove that variable's data from the compiled JSON file while inserting a new class variable will insert that variable's data to the compiled JSON file.
 
-### Modifying Variable Base Objects
+### Modifying Variable Objects
 
 For most variable categories, only the `id` and `name` arguments of variable objects are modified. If the `id` argument is not provided, the id and data for that variable will be generated automatically during compilation.
 
-> if the id of a variable is deleted, the old data of that variable will be overwritten with template data
+> if the id of a variable is removed, the old data of that variable will be overwritten with default data
 
 ```py
-ENEMY = UnitTypeBase(name='Enemy') # random id and template data will be generated
+class UnitType:
+    ENEMY = UnitTypeBase(name='Enemy') # random id and default data will be generated
 ```
 
-The variable base objects of `Variable`, `EntityVariable`, `PlayerVariable`, `UnitTypeGroup`, `PlayerTypeGroup`, and `Region` categories can have their names, datatypes, and default values modified. Most default types are single value strings, booleans, or numbers. Group type data types hold lists with entity types for their default values. 
+### Variable Objects with Datatypes
+
+The variable objects of the `Variable`, `EntityVariable`, `PlayerVariable`, `UnitTypeGroup`, `PlayerTypeGroup`, and `Region` categories can have their names, datatypes, and default values modified.
+
+Default values of variables can hold numbers, strings, booleans, and lists of entity types depending on the variable's data type.
 
 ```py
-TIMER = VariableBase(name='spawn', data_type=DataType.NUMBER, default_value=0)
-SPECIAL_UNIT_TYPES = VariableBase(name='special unit types', data_type=DataType.UNIT_TYPE_GROUP, default_value=[UnitType.FIRE_BOSS, UnitType.OGRE, UnitType.SHARK])
+class Variable:
+    TIMER = VariableBase(name='spawn', data_type=DataType.NUMBER, default_value=0)
+    SPECIAL_UNIT_TYPES = VariableBase(
+        name='special unit types', 
+        data_type=DataType.UNIT_TYPE_GROUP, 
+        default_value=[UnitType.FIRE_BOSS, UnitType.OGRE, UnitType.SHARK]
+    )
 ```
 
-Variables with the `PlayerGroup`, `ItemGroup`, and `UnitGroup` datatypes do not accept default values as they do not require one. Regions also do not accept any default values.
+Variables with `ItemGroup`, `UnitGroup`, `PlayerGroup`, or `Region` datatypes do not accept default values.
 
 ```py
-SPAWN = VariableBase(name='spawn')
+class Region:
+    SPAWN = VariableBase(name='spawn', data_type=DataType.REGION)
 ```
