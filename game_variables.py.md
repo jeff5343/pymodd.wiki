@@ -25,7 +25,7 @@ Removing a class variable will remove that variable's data from the compiled JSO
 
 ### Modifying Variable Objects
 
-For most variable categories, only the `id` and `name` arguments of variable objects are modified. If the `id` argument is not provided, the id and data for that variable will be generated automatically during compilation.
+For most variable categories, only the `id` and `name` arguments of variable objects can be modified. If the `id` argument is not provided, the id and data for that variable will be generated automatically during compilation.
 
 > if the id of a variable is removed, the old data of that variable will be overwritten with default data
 
@@ -42,7 +42,7 @@ Default values of variables can hold numbers, strings, booleans, and lists of en
 
 ```py
 class Variable:
-    TIMER = VariableBase(name='spawn', data_type=DataType.NUMBER, default_value=0)
+    TIMER = VariableBase(name='timer', data_type=DataType.NUMBER, default_value=0)
     SPECIAL_UNIT_TYPES = VariableBase(
         name='special unit types', 
         data_type=DataType.UNIT_TYPE_GROUP, 
@@ -53,6 +53,6 @@ class Variable:
 Variables with `ItemGroup`, `UnitGroup`, `PlayerGroup`, or `Region` datatypes do not accept default values.
 
 ```py
-class Region:
-    SPAWN = VariableBase(name='spawn', data_type=DataType.REGION)
+class Variable:
+    ITEMS = VariableBase(name='items', data_type=DataType.ITEM_GROUP)
 ```
