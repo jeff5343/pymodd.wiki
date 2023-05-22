@@ -18,6 +18,8 @@ If you are using windows, use this command instead
 py -3 -m pip install -U pymodd
 ```
 
+> if the install failed, try installing [rust](https://www.rust-lang.org/tools/install)
+
 ***
 
 Run `pymodd generate-project` in your terminal and pymodd should output a similar error message
